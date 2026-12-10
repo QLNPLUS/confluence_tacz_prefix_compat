@@ -4,11 +4,11 @@
 
 ### 维护
 
-- **跟进 Confluence 1.2.13 与 PortLib 1.3.3**：构建坐标从 1.2.0 时代的 `8940876` / PortLib `8940829`
-  升级到 Confluence 1.2.13（`9774584`）/ PortLib 1.3.3（`9774619`）。代码无需改动——本模组只用到
+- **跟进 Confluence 1.2.14 与 PortLib 1.3.4**：构建坐标从 1.2.0 时代的 `8940876` / PortLib `8940829`
+  升级到 Confluence 1.2.14（`10168196`）/ PortLib 1.3.4（`10077611`）。代码无需改动——本模组只用到
   `PrefixUtils#initPrefix / getPrefixType / createWithMercy / unknown`、`PrefixComponent#type / name / modifiers`
-  与 `PrefixType.UNKNOWN / ACCESSORY`，这些在 1.2.13 中签名与语义都没有变化，`./gradlew build` 在
-  1.2.13 坐标下通过。`mods.toml` 仍声明 `confluence [1.2.0,)`，旧整合包继续可用。
+  与 `PrefixType.UNKNOWN / ACCESSORY`，这些在 1.2.13 与 1.2.14 中都没有变化，`./gradlew build` 在两个版本
+  的新坐标下均通过。`mods.toml` 仍声明 `confluence [1.2.0,)`，旧整合包继续可用。
 
 ### 修复
 
