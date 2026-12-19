@@ -44,7 +44,7 @@ configurations {
 }
 
 dependencies {
-    confluenceDist 'curse.maven:confluence-1209464:10168196'
+    confluenceDist 'curse.maven:confluence-1209464:10248807'
     compileOnly 'curse.maven:timeless-and-classics-zero-1028108:9454481'
     compileOnly 'curse.maven:mesdagportlib-1643194:10077611'
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
